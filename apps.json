@@ -49,6 +49,7 @@
       "apps": [
         { "id": "VideoLAN.VLC", "name": "VLC media player", "description": "Plays almost any audio/video format", "homepage": "https://www.videolan.org/vlc/", "default": true },
         { "id": "OBSProject.OBSStudio", "name": "OBS Studio", "description": "Screen recording and live streaming", "homepage": "https://obsproject.com/", "default": false },
+        { "id": "Klakk.Klakk", "name": "Klakk", "description": "Keyboard sounds while typing (3-day trial, then paid)", "homepage": "https://tryklakk.com/en/windows/", "default": false },
         { "id": "Spotify.Spotify", "name": "Spotify", "description": "Music streaming", "homepage": "https://www.spotify.com/", "default": false },
         { "id": "GIMP.GIMP.3", "name": "GIMP 3", "description": "Open-source image editor", "homepage": "https://www.gimp.org/", "default": false },
         { "id": "ByteDance.CapCut", "name": "CapCut", "description": "Video editor", "homepage": "https://www.capcut.com/", "default": false },
